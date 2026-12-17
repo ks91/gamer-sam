@@ -1,0 +1,9 @@
+logs/
+.loglm_agent
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+# Locally installed prompt and machine-specific host instructions
+/GAMER-SAM.md
+/AGENTS.md
